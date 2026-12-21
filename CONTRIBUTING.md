@@ -15,9 +15,9 @@ MyBX Order welcomes real, verifiable contributions in four categories:
 
 ## Nominating a Founding Knight
 
-Nominations open once the founding period is announced.
+Nominations are open. The founding period runs from 22 December 2026 to 31 January 2027.
 
-Within the founding period (start and end dates follow the official announcement), a contributor who meets all four conditions may self-nominate or be nominated by others:
+Within the founding period (22 December 2026 to 31 January 2027), a contributor who meets all four conditions may self-nominate or be nominated by others:
 
 1. Already a Contributor with verifiable public records covering at least two of the categories above.
 2. The contributions happened within the founding period.
@@ -53,9 +53,9 @@ MyBX Order 欢迎以下四类真实、可核对的贡献：
 
 ### 提名创始骑士
 
-创始期正式公布后开始受理提名。
+提名已开放。创始期为 2026 年 12 月 22 日至 2027 年 1 月 31 日。
 
-在创始期内（起止日期以正式公告为准），满足以下全部条件的贡献者可自荐或由他人提名：
+在创始期内（2026 年 12 月 22 日至 2027 年 1 月 31 日），满足以下全部条件的贡献者可自荐或由他人提名：
 
 1. 已是 Contributor，且有可公开核对的贡献记录，涵盖上述至少两类。
 2. 贡献发生在创始期内。
