@@ -1,9 +1,9 @@
-![MyBX Order — Contributor recognition · Public draft v2.3](./order-header.svg)
+![MyBX Order · Contributor badges · 双狮主徽与盾徽](./order-header.svg)
 
 <p align="center">
-  <strong>MyBX Order · 贡献者徽章体系</strong><br>
-  Recognition for work that passes review and others reuse.<br>
-  记录通过审核、被他人实际复用的贡献。
+  <strong>Public draft v2.3 · 贡献者徽章体系草案</strong><br>
+  MyBX Order recognizes work that passes review and is reused by others.<br>
+  MyBX Order 表彰通过审核并被他人实际复用的贡献。
 </p>
 
 | Guide · 指南 | English | 简体中文 |
@@ -12,33 +12,37 @@
 | **Founding Knight** · v0.3 | [Eligibility & nomination](./FOUNDING-KNIGHT-PUBLIC-v0.3.en.md) | [创始骑士提名条件](./FOUNDING-KNIGHT-PUBLIC-v0.3.md) |
 | **Contribute** | [Contributor guide](./CONTRIBUTING.md) | [参与贡献](./CONTRIBUTING.md#参与贡献中文) |
 
-> **Founding Knight nominations are not yet open.** MyBX will announce the founding period dates.  
-> **创始骑士提名尚未开放。** 创始期起止日期以 MyBX 正式公告为准。
+## Ranks & honors · 段位与荣誉
 
-## Ranks and honors · 段位与荣誉
+**Ranks** reflect contributions in four areas — skills, circles, onboarding and peer review. **Honorary titles** are granted separately by the Council and leave rank unchanged.
 
-**Rank** tracks reviewed contributions across skills, circles, onboarding and peer review. The draft proposes nine ranks, from Squire to Archon. Names and thresholds are illustrative.
+**段位**反映贡献者在技能、建圈、带新人及背书与审核方面的贡献。**荣誉称号**由 By Council 另行授予，不影响段位。
 
-**Honorary titles** recognize specific contributions. The Council grants titles such as Founding Knight separately. They carry no permissions, fee discounts or returns and leave rank unchanged.
+[![Draft badge gallery · Nine ranks and five honorary titles · 九个段位与五项荣誉称号](./order-badges.svg)](./order-badges.svg)
 
-**段位**记录技能、建圈、带新人及背书与审核四类贡献。草案拟设九个段位，从侍从到执事长，名称与晋级门槛均为示例。
+*Badge pairings are illustrative. See the [draft specification](./ORDER-SPEC-PUBLIC-v2.3.en.md) for criteria.*  
+*图案与称号的搭配仅为设计示例，评定条件详见[规格草案](./ORDER-SPEC-PUBLIC-v2.3.md)。*
 
-**荣誉称号**由 By Council 另行授予，用于表彰特定贡献。创始骑士等荣誉称号不改变段位，也不附带权限、费用优惠或收益。
+## Founding Knight · 创始骑士
 
-## Get involved · 参与方式
+**Nominations have yet to open.** MyBX will announce the founding dates. Eligible contributors may then nominate themselves or others. [Read the four conditions →](./FOUNDING-KNIGHT-PUBLIC-v0.3.en.md)
 
-Start with the [contributor guide](./CONTRIBUTING.md). Use [GitHub Issues](https://github.com/mybx-io/order/issues) for questions and proposals. Issues are public. Keep personal details private. Circles and pull requests are currently closed.
+**提名尚未开放。** 创始期起止日期以 MyBX 正式公告为准。届时可自荐或由他人提名。[查看四项条件 →](./FOUNDING-KNIGHT-PUBLIC-v0.3.md)
 
-请先阅读[贡献指南](./CONTRIBUTING.md#参与贡献中文)，再通过 [GitHub Issues](https://github.com/mybx-io/order/issues) 提问或提交建议。讨论内容公开，请勿透露个人信息。建圈暂未开放，暂不受理 Pull Request。
+## Contribute · 参与贡献
+
+Use [GitHub Issues](https://github.com/mybx-io/order/issues) for questions and proposals. Keep personal details out of public posts. Circles and pull requests are currently closed.
+
+欢迎通过 [GitHub Issues](https://github.com/mybx-io/order/issues) 提问或提出建议。请勿公开个人信息。建圈暂未开放，暂不受理 Pull Request。
 
 ---
 
-Badges indicate contribution level only. They are free, cannot be bought or transferred, and do not represent returns, investments, qualifications or credentials.
+Badges recognize contribution only. They are free, cannot be bought or transferred, and do not represent returns, investments, qualifications or credentials. Honors carry no permissions, discounts or returns.
 
-徽章仅表示贡献等级，免费授予，不可购买或转让，不代表收益、投资、资质或资格。
+徽章仅表示贡献等级，免费授予，不可购买或转让，不代表收益、投资、资质或资格。荣誉称号不附带权限、费用优惠或收益。
 
-This draft may change. Names are pending trademark checks.  
-本规格为草案，名称尚未进行商标检索，可能调整。
+Names and thresholds are examples. Trademark checks are pending.  
+名称与晋级门槛均为示例，名称尚未进行商标检索，可能调整。
 
 [MyBX](https://github.com/mybx-io) · Maintainer / 维护方 · 2026-12-22  
 MyBX is a brand of ACN International Pte Ltd.  
