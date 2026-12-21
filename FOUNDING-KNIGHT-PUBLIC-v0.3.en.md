@@ -5,7 +5,7 @@ Founding Knight is an honorary title of the MyBX Order. It recognizes people who
 
 ## Who can receive it
 1. A Contributor with a verifiable record covering at least two categories (skills, circles, onboarding, endorsement and review).
-2. The contributions happened within the founding period (start and end dates follow the official announcement).
+2. The contributions happened within the founding period (22 December 2026 to 31 January 2027).
 3. The contributions passed review and involve no real accounts, unapproved circles or unsourced figures.
 4. The person agrees to the grant and chooses how to be named (real name, nickname or anonymous).
 
