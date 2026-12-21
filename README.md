@@ -31,9 +31,9 @@
 
 ## Contribute · 参与贡献
 
-Use [GitHub Issues](https://github.com/mybx-io/order/issues) for questions and proposals. Keep personal details out of public posts. Circles and pull requests are currently closed.
+Use [GitHub Issues](https://github.com/mybx-io/order/issues) for questions and proposals. Keep personal details out of public posts. Pull requests for text edits are welcome. Circles are not yet open.
 
-欢迎通过 [GitHub Issues](https://github.com/mybx-io/order/issues) 提问或提出建议。请勿公开个人信息。建圈暂未开放，暂不受理 Pull Request。
+欢迎通过 [GitHub Issues](https://github.com/mybx-io/order/issues) 提问或提出建议。请勿公开个人信息。欢迎通过 Pull Request 修改文字。建圈暂未开放。
 
 ---
 
@@ -46,4 +46,4 @@ Names and thresholds are examples. Trademark checks are pending.
 
 [MyBX](https://github.com/mybx-io) · Maintainer / 维护方 · 2026-12-22  
 MyBX is a brand of ACN International Pte Ltd.  
-© 2026 ACN International Pte Ltd. No license has been granted. 目前未授予任何许可。
+© 2026 ACN International Pte Ltd. Text / 文字许可 · [CC BY 4.0](./LICENSE)
