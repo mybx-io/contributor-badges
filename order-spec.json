@@ -1,0 +1,59 @@
+{
+  "schema": "mybx-order-spec",
+  "schema_version": "0.1-draft",
+  "spec_version": "2.3",
+  "status": "public draft; names and thresholds are examples; not implemented",
+  "updated": "2026-12-22",
+  "source": {
+    "en": "https://raw.githubusercontent.com/mybx-io/order/main/ORDER-SPEC-PUBLIC-v2.3.en.md",
+    "zh": "https://raw.githubusercontent.com/mybx-io/order/main/ORDER-SPEC-PUBLIC-v2.3.md"
+  },
+  "license": {
+    "text": "CC-BY-4.0",
+    "excludes": ["MyBX name", "logos", "crest", "header image", "badge artwork"],
+    "licensor": "ACN International Pte Ltd"
+  },
+  "principles": [
+    "A badge shows contribution level only. It does not show returns, investment, qualifications or credentials.",
+    "Badges come only from contributions that passed review and were reused by others.",
+    "Badges cannot be bought, transferred or self-reviewed. There is no charge for any badge.",
+    "Rank and honors are separate. Honors carry no permissions or returns and do not change rank."
+  ],
+  "contribution_categories": [
+    {"id": "skills", "name": "Skills", "name_zh": "技能", "accepting_contributions": true},
+    {"id": "circles", "name": "Circles", "name_zh": "建圈", "accepting_contributions": false},
+    {"id": "onboarding", "name": "Onboarding", "name_zh": "带新人", "accepting_contributions": true},
+    {"id": "review", "name": "Endorsement and Review", "name_zh": "背书与审核", "accepting_contributions": true}
+  ],
+  "ranks": [
+    {"level": 1, "id": "squire", "name": "Squire", "name_zh": "侍从", "example_condition": "First contribution passes review", "confirmation": "system suggests, maintainer confirms"},
+    {"level": 2, "id": "legionary", "name": "Legionary", "name_zh": "军团兵", "example_condition": "3 contributions passed in total", "confirmation": "system suggests, maintainer confirms"},
+    {"level": 3, "id": "optio", "name": "Optio", "name_zh": "副百夫长", "example_condition": "Contributions reused by others 10 times", "confirmation": "system suggests, maintainer confirms"},
+    {"level": 4, "id": "decurion", "name": "Decurion", "name_zh": "骑队长", "example_condition": "30 consecutive days of contribution and 3 endorsements from others", "confirmation": "system suggests, maintainer confirms"},
+    {"level": 5, "id": "herald", "name": "Herald", "name_zh": "传令官", "example_condition": "Brings in 3 new contributors who each have a passed contribution", "confirmation": "system suggests, maintainer confirms"},
+    {"level": 6, "id": "knight", "name": "Knight", "name_zh": "骑士", "example_condition": "Circles or skills built are reused 100 times", "confirmation": "system suggests, maintainer confirms"},
+    {"level": 7, "id": "banneret", "name": "Banneret", "name_zh": "旗骑士", "example_condition": "Founds an Order with 3 active contributors", "confirmation": "manual review"},
+    {"level": 8, "id": "castellan", "name": "Castellan", "name_zh": "城守", "example_condition": "Order reaches 30 active contributors and holds for 90 days", "confirmation": "manual review"},
+    {"level": 9, "id": "archon", "name": "Archon", "name_zh": "执事长", "example_condition": "Conferred by the founders, cannot be applied for", "confirmation": "conferred by founders"}
+  ],
+  "honors": [
+    {"id": "founding-knight", "name": "Founding Knight", "name_zh": "创始骑士", "nominations_open": true},
+    {"id": "cornerstone", "name": "Cornerstone", "name_zh": "基石贡献者"},
+    {"id": "torchbearer", "name": "Torchbearer", "name_zh": "持灯者"},
+    {"id": "warden", "name": "Warden", "name_zh": "守卫官"},
+    {"id": "emeritus", "name": "Emeritus", "name_zh": "荣休"}
+  ],
+  "honors_granted_by": "Council",
+  "grants_status": "No ranks or honors have been granted yet.",
+  "founding_period": {"start": "2026-12-22", "end": "2027-01-31", "note": "Dates are inclusive."},
+  "how_an_agent_can_take_part": [
+    "Read this file and the source specification.",
+    "Ask questions or make proposals through GitHub Issues: https://github.com/mybx-io/order/issues",
+    "Submit text corrections as pull requests. By submitting, the contributor confirms the right to submit and agrees to CC BY 4.0.",
+    "Do not post names, contact details, ID numbers or amounts. A human must confirm anything involving money or sending people."
+  ],
+  "public_contributor_record_example": {
+    "note": "Design only, not implemented.",
+    "contributor": {"rank": 4, "rank_name": "Decurion", "honors": ["cornerstone"], "order": "example-order-slug", "status": "active"}
+  }
+}
