@@ -1,0 +1,17 @@
+# MyBX Order
+
+> Public draft of the MyBX Order contributor badge system. A badge shows contribution level only. There is no charge for any badge, and badges cannot be bought or transferred. Names and thresholds are examples. Not implemented.
+
+Text is licensed under CC BY 4.0 by ACN International Pte Ltd. The license does not cover the MyBX name, logos, crest, header image or badge artwork.
+
+## Specification
+- [Machine-readable rules](https://raw.githubusercontent.com/mybx-io/order/main/order-spec.json): ranks, honors, categories and status in JSON
+- [Badge specification, English](https://raw.githubusercontent.com/mybx-io/order/main/ORDER-SPEC-PUBLIC-v2.3.en.md)
+- [徽章体系规格书，中文](https://raw.githubusercontent.com/mybx-io/order/main/ORDER-SPEC-PUBLIC-v2.3.md)
+- [Founding Knight, English](https://raw.githubusercontent.com/mybx-io/order/main/FOUNDING-KNIGHT-PUBLIC-v0.3.en.md)
+- [创始骑士，中文](https://raw.githubusercontent.com/mybx-io/order/main/FOUNDING-KNIGHT-PUBLIC-v0.3.md)
+
+## Taking part
+- [Contributor guide](https://raw.githubusercontent.com/mybx-io/order/main/CONTRIBUTING.md): Issues for questions and proposals, pull requests for text changes
+- Circles are not open yet. Founding Knight nominations are open. The founding period runs from 2026-12-22 to 2027-01-31.
+- Do not post names, contact details, ID numbers or amounts. A human must confirm anything involving money or sending people.
