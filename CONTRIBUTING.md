@@ -9,7 +9,8 @@ MyBX Order welcomes real, verifiable contributions in four categories:
 
 ## Before you contribute
 
-- This repository has no license yet. Please use Issues for nominations, questions and proposals. Pull requests are not accepted for now.
+- This repository is licensed under CC BY 4.0 (see LICENSE). By submitting a contribution, you confirm that you wrote it or have the right to submit it, and you agree that it is published under the same license.
+- Use Issues for nominations, questions and proposals. Pull requests for text changes are welcome.
 - Do not post phone numbers, email addresses, ID numbers or other private details in Issues or comments.
 
 ## Nominating a Founding Knight
@@ -46,7 +47,8 @@ MyBX Order 欢迎以下四类真实、可核对的贡献：
 
 ### 贡献前请注意
 
-- 本仓库尚未设定许可。提名、提问和提议请用 Issue，暂不受理 Pull Request。
+- 本仓库按 CC BY 4.0 授权（详见 LICENSE）。提交贡献即表示你确认内容由你本人创作或你有权提交，并同意它按同一许可发布。
+- 提名、提问和提议请用 Issue。文字修改欢迎提交 Pull Request。
 - 不要在 Issue 或评论里贴手机号、邮箱、证件号或其他个人信息。
 
 ### 提名创始骑士
