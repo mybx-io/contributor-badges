@@ -1,0 +1,71 @@
+# Contributing to MyBX Order
+
+MyBX Order welcomes real, verifiable contributions in four categories:
+
+1. **Skills:** create, improve or maintain reusable skills, specs or documentation.
+2. **Circles (not open yet):** build and maintain approved topic circles and their collaboration rules.
+3. **Onboarding:** write guides, answer questions and help new contributors make their first valid contribution.
+4. **Endorsement and Review:** give substantive review of skills, docs or proposals from others.
+
+## Before you contribute
+
+- This repository has no license yet. Please use Issues for nominations, questions and proposals. Pull requests are not accepted for now.
+- Do not post phone numbers, email addresses, ID numbers or other private details in Issues or comments.
+
+## Nominating a Founding Knight
+
+Nominations open once the founding period is announced.
+
+Within the founding period (start and end dates follow the official announcement), a contributor who meets all four conditions may self-nominate or be nominated by others:
+
+1. Already a Contributor with verifiable public records covering at least two of the categories above.
+2. The contributions happened within the founding period.
+3. The contributions passed review and involve no real accounts, unapproved circles or unsourced figures.
+4. The nominee agrees to the grant and chooses how to be named (real name, nickname or anonymous). Real names are not collected through Issues. In the template, choose Nickname or Anonymous for now.
+
+Open an Issue with the **Founding Knight Nomination** template. If someone else nominates you, confirm in a comment on that Issue.
+
+The naming choice controls how you appear in the honor list. Your GitHub handle on the Issue itself stays public.
+
+## Important
+
+- Founding Knight is granted By Council. There is no charge. It cannot be bought, transferred or arranged through a proxy.
+- It carries no permissions, fee discounts or returns, and does not change rank.
+- It does not stand for any financial, medical, legal or other qualification.
+
+---
+
+## 参与贡献（中文）
+
+MyBX Order 欢迎以下四类真实、可核对的贡献：
+
+1. **技能：** 提交、改进或维护可复用的技能、规范或文档。
+2. **建圈（尚未开放）：** 建设并维护经批准的专题圈子及协作规则。
+3. **带新人：** 编写入门指南、解答问题，协助新贡献者完成第一次有效贡献。
+4. **背书与审核：** 对他人提交的技能、文档或提案做实质性审核。
+
+### 贡献前请注意
+
+- 本仓库尚未设定许可。提名、提问和提议请用 Issue，暂不受理 Pull Request。
+- 不要在 Issue 或评论里贴手机号、邮箱、证件号或其他个人信息。
+
+### 提名创始骑士
+
+创始期正式公布后开始受理提名。
+
+在创始期内（起止日期以正式公告为准），满足以下全部条件的贡献者可自荐或由他人提名：
+
+1. 已是 Contributor，且有可公开核对的贡献记录，涵盖上述至少两类。
+2. 贡献发生在创始期内。
+3. 贡献已通过审核，不涉及真实账号、未批准的圈子或无来源的数字。
+4. 本人同意被授予，并选择署名方式（实名、昵称或匿名）。目前不通过 Issue 收集真实姓名，模板中请先选择昵称或匿名。
+
+请用 **Founding Knight Nomination** 模板新建 Issue。他人提名的，被提名人须在该 Issue 下留言确认。
+
+署名方式只决定你在荣誉名单上的显示方式。Issue 上的 GitHub 账号名本身仍是公开的。
+
+### 重要说明
+
+- 创始骑士由 By Council 授予，不收费，不能购买、转让或代办。
+- 不带任何权限、费用优惠或收益，不改变段位。
+- 不代表任何金融、医疗、法律或其他资质。
