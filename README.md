@@ -25,9 +25,9 @@
 
 ## Founding Knight · 创始骑士
 
-**Nominations have yet to open.** MyBX will announce the founding dates. Eligible contributors may then nominate themselves or others. [Read the four conditions →](./FOUNDING-KNIGHT-PUBLIC-v0.3.en.md)
+**Nominations are open.** The founding period runs from 22 December 2026 to 31 January 2027. Eligible contributors may nominate themselves or others. [Read the four conditions →](./FOUNDING-KNIGHT-PUBLIC-v0.3.en.md)
 
-**提名尚未开放。** 创始期起止日期以 MyBX 正式公告为准。届时可自荐或由他人提名。[查看四项条件 →](./FOUNDING-KNIGHT-PUBLIC-v0.3.md)
+**提名已开放。** 创始期为 2026 年 12 月 22 日至 2027 年 1 月 31 日。符合条件者可自荐或由他人提名。[查看四项条件 →](./FOUNDING-KNIGHT-PUBLIC-v0.3.md)
 
 ## Contribute · 参与贡献
 
