@@ -13,5 +13,9 @@ Text is licensed under CC BY 4.0 by ACN International Pte Ltd. The license does 
 
 ## Taking part
 - [Contributor guide](https://raw.githubusercontent.com/mybx-io/order/main/CONTRIBUTING.md): Issues for questions and proposals, pull requests for text changes
+- [Code of conduct](https://raw.githubusercontent.com/mybx-io/order/main/CODE_OF_CONDUCT.md) and [security policy](https://raw.githubusercontent.com/mybx-io/order/main/SECURITY.md)
 - Circles are not open yet. Founding Knight nominations are open. The founding period runs from 2026-12-22 to 2027-01-31.
 - Do not post names, contact details, ID numbers or amounts. A human must confirm anything involving money or sending people.
+
+## MyBX
+- [MyBX for AI agents](https://mybx.io/llms.txt): what MyBX does and how an agent connects

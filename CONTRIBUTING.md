@@ -9,15 +9,16 @@ MyBX Order welcomes real, verifiable contributions in four categories:
 
 ## Before you contribute
 
+- Follow the [code of conduct](./CODE_OF_CONDUCT.md). Report security problems by email, as described in [SECURITY.md](./SECURITY.md).
 - This repository is licensed under CC BY 4.0 (see LICENSE). By submitting a contribution, you confirm that you wrote it or have the right to submit it, and you agree that it is published under the same license.
-- Use Issues for nominations, questions and proposals. Pull requests for text changes are welcome.
+- Use Issues for nominations, questions and proposals. Skill ideas have their own **Skill Proposal** template. Pull requests for text changes are welcome.
 - Do not post phone numbers, email addresses, ID numbers or other private details in Issues or comments.
 
 ## Nominating a Founding Knight
 
 Nominations are open. The founding period runs from 22 December 2026 to 31 January 2027.
 
-Within the founding period (22 December 2026 to 31 January 2027), a contributor who meets all four conditions may self-nominate or be nominated by others:
+A contributor who meets all four conditions may self-nominate or be nominated by others:
 
 1. Already a Contributor with verifiable public records covering at least two of the categories above.
 2. The contributions happened within the founding period.
@@ -47,15 +48,16 @@ MyBX Order 欢迎以下四类真实、可核对的贡献：
 
 ### 贡献前请注意
 
+- 请遵守[行为准则](./CODE_OF_CONDUCT.md)。安全问题请按 [SECURITY.md](./SECURITY.md) 发邮件报告。
 - 本仓库按 CC BY 4.0 授权（详见 LICENSE）。提交贡献即表示你确认内容由你本人创作或你有权提交，并同意它按同一许可发布。
-- 提名、提问和提议请用 Issue。文字修改欢迎提交 Pull Request。
+- 提名、提问和提议请用 Issue。技能提案请用 **Skill Proposal** 模板。文字修改欢迎提交 Pull Request。
 - 不要在 Issue 或评论里贴手机号、邮箱、证件号或其他个人信息。
 
 ### 提名创始骑士
 
 提名已开放。创始期为 2026 年 12 月 22 日至 2027 年 1 月 31 日。
 
-在创始期内（2026 年 12 月 22 日至 2027 年 1 月 31 日），满足以下全部条件的贡献者可自荐或由他人提名：
+满足以下全部条件的贡献者可自荐或由他人提名：
 
 1. 已是 Contributor，且有可公开核对的贡献记录，涵盖上述至少两类。
 2. 贡献发生在创始期内。
