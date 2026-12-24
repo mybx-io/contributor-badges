@@ -51,7 +51,7 @@ Only results that passed review and were reused by others count. Mutual boosting
 | Warden | 守卫官 |
 | Emeritus | 荣休 |
 
-Honorary titles are granted By Council. They cannot be applied for, bought or transferred. Each grant states its reason and is recorded. They carry no permissions or returns and do not change rank.
+Honorary titles are granted By Council. They cannot be bought or transferred. Founding Knight is open to nomination, by yourself or by others, during the founding period. The other titles cannot be applied for. A nomination is not a grant. Each grant states its reason and is recorded. They carry no permissions or returns and do not change rank.
 
 ## 6. Founding your own Order
 - Condition: Knight or above, with 3 active contributors (example).
