@@ -5,15 +5,15 @@
 Text is licensed under CC BY 4.0 by ACN International Pte Ltd. The license does not cover the MyBX name, logos, crest, header image or badge artwork.
 
 ## Specification
-- [Machine-readable rules](https://raw.githubusercontent.com/mybx-io/order/main/order-spec.json): ranks, honors, categories and status in JSON
-- [Badge specification, English](https://raw.githubusercontent.com/mybx-io/order/main/ORDER-SPEC-PUBLIC-v2.3.en.md)
-- [徽章体系规格书，中文](https://raw.githubusercontent.com/mybx-io/order/main/ORDER-SPEC-PUBLIC-v2.3.md)
-- [Founding Knight, English](https://raw.githubusercontent.com/mybx-io/order/main/FOUNDING-KNIGHT-PUBLIC-v0.3.en.md)
-- [创始骑士，中文](https://raw.githubusercontent.com/mybx-io/order/main/FOUNDING-KNIGHT-PUBLIC-v0.3.md)
+- [Machine-readable rules](https://raw.githubusercontent.com/mybx-io/contributor-badges/main/order-spec.json): ranks, honors, categories and status in JSON
+- [Badge specification, English](https://raw.githubusercontent.com/mybx-io/contributor-badges/main/docs/badge-spec.en.md)
+- [徽章体系规格书，中文](https://raw.githubusercontent.com/mybx-io/contributor-badges/main/docs/badge-spec.zh.md)
+- [Founding Knight, English](https://raw.githubusercontent.com/mybx-io/contributor-badges/main/docs/founding-knight.en.md)
+- [创始骑士，中文](https://raw.githubusercontent.com/mybx-io/contributor-badges/main/docs/founding-knight.zh.md)
 
 ## Taking part
-- [Contributor guide](https://raw.githubusercontent.com/mybx-io/order/main/CONTRIBUTING.md): Issues for questions and proposals, pull requests for text changes
-- [Code of conduct](https://raw.githubusercontent.com/mybx-io/order/main/CODE_OF_CONDUCT.md) and [security policy](https://raw.githubusercontent.com/mybx-io/order/main/SECURITY.md)
+- [Contributor guide](https://raw.githubusercontent.com/mybx-io/contributor-badges/main/CONTRIBUTING.md): Issues for questions and proposals, pull requests for text changes
+- [Code of conduct](https://raw.githubusercontent.com/mybx-io/contributor-badges/main/CODE_OF_CONDUCT.md) and [security policy](https://raw.githubusercontent.com/mybx-io/contributor-badges/main/SECURITY.md)
 - Circles are not open yet. Founding Knight nominations are open. The founding period runs from 2026-12-22 to 2027-01-31.
 - Do not post names, contact details, ID numbers or amounts. A human must confirm anything involving money or sending people.
 

@@ -1,6 +1,6 @@
 # MyBX Order Contributor Badge System: Specification (Public v2.3)
 
-Date: 2026-12-22
+Date: 2026-12-24
 Note: all numbers and thresholds marked "example" are placeholders with no measured data. Names and badges have not been trademark-checked. Cornerstone, Archon, Herald and Warden are known to need extra checking.
 
 ## 1. Principles

@@ -20,7 +20,7 @@ This applies to Issues, pull requests, reviews and comments in this repository.
 
 ## What happens
 
-Maintainers may edit or hide a comment, close an Issue or pull request, or block an account. Serious or repeated cases may also affect a badge, under section 4 of the [badge specification](./ORDER-SPEC-PUBLIC-v2.3.en.md).
+Maintainers may edit or hide a comment, close an Issue or pull request, or block an account. Serious or repeated cases may also affect a badge, under section 4 of the [badge specification](./docs/badge-spec.en.md).
 
 To report a problem, email **market@mybx.io** with the subject line "Conduct". Include a link. Do not repeat private details in the email.
 
@@ -48,6 +48,6 @@ To report a problem, email **market@mybx.io** with the subject line "Conduct". I
 
 ## 怎么处理
 
-维护者可以修改或隐藏评论、关闭 Issue 或 Pull Request，或屏蔽账号。情节严重或多次发生的，可能按[规格书](./ORDER-SPEC-PUBLIC-v2.3.md)第 4 节影响徽章。
+维护者可以修改或隐藏评论、关闭 Issue 或 Pull Request，或屏蔽账号。情节严重或多次发生的，可能按[规格书](./docs/badge-spec.zh.md)第 4 节影响徽章。
 
 举报请发邮件到 **market@mybx.io**，标题写「Conduct」，附上链接。邮件里不要重复他人的个人信息。
