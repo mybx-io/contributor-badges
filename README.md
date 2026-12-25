@@ -53,6 +53,5 @@ Names and thresholds are examples. Trademark checks are pending.
 名称与晋级门槛均为示例，名称尚未进行商标检索，可能调整。
 
 [MyBX](https://github.com/mybx-io) · Maintainer / 维护方 · 2026-12-24  
-MyBX is a brand of ACN International Pte Ltd.  
-© 2026 ACN International Pte Ltd. Text / 文字许可 · [CC BY 4.0](./LICENSE)
+© 2026 MyBX. Text / 文字许可 · [CC BY 4.0](./LICENSE)
 The license covers text only. It does not cover the MyBX name, logos, crest, header image or badge artwork. 该许可仅限文字，不包括 MyBX 名称、标识、纹章、页头图片和徽章图形。
