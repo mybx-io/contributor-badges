@@ -79,7 +79,7 @@ Honorary titles are granted By Council. They cannot be bought or transferred. Fo
 Only rank, honors and Order identifier are public. No names, contact details or amounts. Design only, not implemented.
 
 ## 9. Visual
-Dark blue #10192E, cobalt #4169E6, light blue #77ABFF, snow #FBFCFF, brushed silver-titanium edge. Gold appears only on the honor shield edge. Badge subtitles are at least 11px.
+Obsidian #0B0D12, champagne gold #D0BC91, light champagne #D4BD8F, paper #FDFCFB, brushed silver-titanium edge. A gold edge appears only on Lv. 9 and the honor shields. Badge subtitles are at least 11px.
 
 ## 10. Risks and blind spots
 | Risk | Response |
